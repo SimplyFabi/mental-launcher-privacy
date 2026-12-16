@@ -2,7 +2,7 @@
 
 This repository hosts the official privacy policy for the Windows desktop application **Mental - The Legacy Launcher** (available via the Microsoft Store).
 
-📄 **Read the Privacy Policy:** [View Privacy Policy](https://github.io)
+📄 **Read the Privacy Policy:** [View Privacy Policy]([https://github.io](https://simplyfabi.github.io/mental-launcher-privacy/))
 
 ---
 
@@ -10,4 +10,4 @@ This repository hosts the official privacy policy for the Windows desktop applic
 
 Dieses Repository enthält die offizielle Datenschutzerklärung für die Windows-Desktop-Anwendung **Mental - The Legacy Launcher** (verfügbar im Microsoft Store).
 
-📄 **Zur Datenschutzerklärung:** [Datenschutzerklärung öffnen](https://github.io)
+📄 **Zur Datenschutzerklärung:** [Datenschutzerklärung öffnen]([https://github.io](https://simplyfabi.github.io/mental-launcher-privacy/))
